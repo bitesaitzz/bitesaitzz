@@ -1,10 +1,9 @@
 <h2 align="center">Hi, I'm Aleksander 👋</h2>
-<p align="center"><b>Backend engineer · Java / Spring · CS student at Gdańsk University of Technology 🇵🇱</b></p>
+<p align="center"><b> Software Engineer · CS student at Gdańsk University of Technology </b></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aliaksandr-shydlouski-9119442a3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:shidloalex@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.instagram.com/_shydlovskij_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
 ### 🛠️ Stack
@@ -27,10 +26,10 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**QuickCloud**](https://github.com/bitesaitzz/quickcloud) · [live](https://quickcloud.xyz) | Share files & text across devices with a one-time code | Spring Boot microservices, RabbitMQ, Redis, K8s |
+| [**QuickCloud**](https://github.com/bitesaitzz/quickcloud) | Share files & text across devices with a one-time code | Spring Boot microservices, RabbitMQ, Redis, K8s |
 | [**QuickPost**](https://github.com/bitesaitzz/QuickPost-WebApp) | Twitter-like microservices app | Spring Boot, Kafka, Redis, PostgreSQL |
 | [**PAdESigner**](https://github.com/bitesaitzz/PAdESigner) | PAdES PDF signing & verification with keys on a USB drive | Java, RSA-4096, AES, iText |
-| [**WrappedStats bot**](https://github.com/bitesaitzz/Spotify-Bot-Telegram) · [try it](https://t.me/wrapped_stats_bot) | Your Spotify stats in Telegram, weekly | Python, Flask, PostgreSQL |
+| [**WrappedStats bot**](https://github.com/bitesaitzz/Spotify-Bot-Telegram) | Your Spotify stats in Telegram, weekly | Python, Flask, PostgreSQL |
 | [**Report-Task-Bot**](https://github.com/bitesaitzz/Report-Task-Bot) | Reporting & task bot built for a real company | Java, Spring Boot |
 
 ### 📈 Stats
